@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-t7rzndnv\main.py", line 11
+    return (1 if len(word) == else len(word)) + (7 if uese_all(word, available) else 0)
+            ^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-06am5309\main.py", line 11
+    return (1 if len(word) == else len(word)) + (7 if uese_all(word, available) else 0)
+            ^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-3fleug15\main.py", line 11
+    return (1 if len(word) == else len(word)) + (7 if uese_all(word, available) else 0)
+            ^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-me_j9mad\main.py", line 11
+    return (1 if len(word) == else len(word)) + (7 if uese_all(word, available) else 0)
+            ^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-c84jd2t9\main.py", line 11
+    return (1 if len(word) == else len(word)) + (7 if uese_all(word, available) else 0)
+            ^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression

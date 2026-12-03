@@ -1,0 +1,70 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n3_a2_da\main.py", line 17, in <module>
+    score = word_score(word, available, required)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n3_a2_da\main.py", line 9, in word_score
+    if not check_word(word, available, required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n3_a2_da\main.py", line 7, in check_word
+    return len(word) >= 4 and uese_all(word, required) and uese_only(word, available)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n3_a2_da\main.py", line 5, in uese_all
+    return set(required.lower()) <= ser(word.lower())
+                                    ^^^
+NameError: name 'ser' is not defined. Did you mean: 'set'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-rfgkatoy\main.py", line 17, in <module>
+    score = word_score(word, available, required)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-rfgkatoy\main.py", line 9, in word_score
+    if not check_word(word, available, required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-rfgkatoy\main.py", line 7, in check_word
+    return len(word) >= 4 and uese_all(word, required) and uese_only(word, available)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-rfgkatoy\main.py", line 5, in uese_all
+    return set(required.lower()) <= ser(word.lower())
+                                    ^^^
+NameError: name 'ser' is not defined. Did you mean: 'set'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-448ggzda\main.py", line 17, in <module>
+    score = word_score(word, available, required)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-448ggzda\main.py", line 9, in word_score
+    if not check_word(word, available, required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-448ggzda\main.py", line 7, in check_word
+    return len(word) >= 4 and uese_all(word, required) and uese_only(word, available)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-448ggzda\main.py", line 5, in uese_all
+    return set(required.lower()) <= ser(word.lower())
+                                    ^^^
+NameError: name 'ser' is not defined. Did you mean: 'set'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bxempxb7\main.py", line 17, in <module>
+    score = word_score(word, available, required)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bxempxb7\main.py", line 9, in word_score
+    if not check_word(word, available, required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bxempxb7\main.py", line 7, in check_word
+    return len(word) >= 4 and uese_all(word, required) and uese_only(word, available)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bxempxb7\main.py", line 5, in uese_all
+    return set(required.lower()) <= ser(word.lower())
+                                    ^^^
+NameError: name 'ser' is not defined. Did you mean: 'set'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g5f47gi7\main.py", line 17, in <module>
+    score = word_score(word, available, required)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g5f47gi7\main.py", line 9, in word_score
+    if not check_word(word, available, required):
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g5f47gi7\main.py", line 7, in check_word
+    return len(word) >= 4 and uese_all(word, required) and uese_only(word, available)
+                              ~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g5f47gi7\main.py", line 5, in uese_all
+    return set(required.lower()) <= ser(word.lower())
+                                    ^^^
+NameError: name 'ser' is not defined. Did you mean: 'set'?
