@@ -16,5 +16,23 @@
     "timed_out": false,
     "exit_code": 0,
     "error": null
+  },
+  {
+    "run": 3,
+    "start": "2026-12-14T13:30:32.232",
+    "duration_s": 0.171,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
+  },
+  {
+    "run": 4,
+    "start": "2026-12-14T13:33:56.765",
+    "duration_s": 0.08,
+    "timeout_s": 3,
+    "timed_out": false,
+    "exit_code": 0,
+    "error": null
   }
 ]
