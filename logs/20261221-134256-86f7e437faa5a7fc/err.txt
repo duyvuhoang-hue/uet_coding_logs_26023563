@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-v5oeg168\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-jseprrvr\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ywoinv0x\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-dps1x3fg\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xnutq2q7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-uqrvem_s\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-0zbywgyq\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m0tizu2k\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-00pdwpz1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ty9u0xbc\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined

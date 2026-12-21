@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-tj3sum3h\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-akn8_pdg\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-d5tw3mly\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2avth2tp\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-4gf3kwta\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ybkyy6fz\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-eda64m5x\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_3wq0kxt\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-hg8ldat6\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-x4t_ag87\main.py", line 1, in <module>
+    n
+NameError: name 'n' is not defined

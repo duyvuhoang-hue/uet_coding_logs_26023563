@@ -1,0 +1,66 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xc1m1ay1\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2euvnbic\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-29r0a2db\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n9qajbu0\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-omug24cd\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-y9le580t\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ts5_hg2z\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xnp7p5hr\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-6jeimfyz\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-h12kt2pc\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-od592m9e\main.py", line 8, in <module>
+    if i%j==0:
+         ^
+NameError: name 'j' is not defined

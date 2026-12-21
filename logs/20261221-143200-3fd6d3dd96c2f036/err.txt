@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-whj05ury\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_23_0s3q\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nif6soo4\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e_q0rpob\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-39z75s7z\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-3h7peufg\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xv2n8a02\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m_4mofs3\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-llury4of\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-085c42ig\main.py", line 1
+    n = 
+        ^
+SyntaxError: invalid syntax

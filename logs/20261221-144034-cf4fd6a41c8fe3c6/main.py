@@ -1,0 +1,1 @@
+day = list(map(int, input().split()))

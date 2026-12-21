@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-fuijk01b\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bemw_no7\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kzqgax09\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-fw17zpcw\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-000j3aoq\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2_39pr8t\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-w681t9iw\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-c6fokdla\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-1wt_1nr6\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-f18tr3gj\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-5lf0_fiw\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xmhhc3pq\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-pd0_o4uw\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-50r55c69\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m8r9bubv\main.py", line 5, in <module>
+    n = ỉnt(n)
+        ^^^
+NameError: name 'ỉnt' is not defined. Did you mean: 'int'?

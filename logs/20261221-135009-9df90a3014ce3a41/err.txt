@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-h6k9irup\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-qaegxc_h\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-wixi8sp7\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nh3iwltc\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-fj39x1_e\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kewjxz78\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-6e9lr6s1\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-o3ol_7hf\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-0xlkeuy7\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vclnc5s_\main.py", line 17
+    elif denta = 0:
+         ^^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

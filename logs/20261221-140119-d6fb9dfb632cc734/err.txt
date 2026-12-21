@@ -1,0 +1,90 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xr9ek9m0\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vi0nwl1x\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9niwznf7\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-c1mad9jk\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-iuyv1n71\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-aqu73_ae\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bt_bdoui\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-icb8jvlc\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-gk1cz160\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-tgo18zbw\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-l1aye5sc\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-oemrnedt\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-40n8uzcs\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e4adk8cj\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-da8bupi5\main.py", line 4, in <module>
+    n = int(intput())
+            ^^^^^^
+NameError: name 'intput' is not defined. Did you mean: 'input'?

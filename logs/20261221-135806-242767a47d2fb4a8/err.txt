@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-dqvlcgpp\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-j10y4448\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-a1xtueke\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-holqx6l4\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-qc9i9omn\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-h8o9w3wo\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-82szqieq\main.py", line 3
+    return len(set(a))==len(set(b))==len(zip(a,b)):
+                                                  ^
+SyntaxError: invalid syntax

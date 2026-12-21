@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-300cjt3m\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-anzmhyhv\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ja2hxb__\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_e2udjof\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-n43mzmrv\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bqf22tif\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-v1_smcf2\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zcsy472g\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-s11tdb3m\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-37i9mh4_\main.py", line 18
+    x = -b/2a
+           ^
+SyntaxError: invalid decimal literal

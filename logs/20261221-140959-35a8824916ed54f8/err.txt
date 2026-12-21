@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-lufd8ndq\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ds_25x4z\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-4tpj5wb7\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-l5aw43z8\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-cio9p6zf\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-f10cmcni\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-boq2qc7b\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-448vc06e\main.py", line 7
+    if tong = n:
+       ^^^^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
