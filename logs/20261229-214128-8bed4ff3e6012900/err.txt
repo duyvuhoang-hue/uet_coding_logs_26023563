@@ -1,0 +1,80 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e9bz190a\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e9bz190a\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kjd6duv4\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kjd6duv4\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mr_q3xhw\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mr_q3xhw\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zxtpfvtg\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zxtpfvtg\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-3w8vd66c\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-3w8vd66c\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-wc7v8jg7\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-wc7v8jg7\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g3ccao5o\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g3ccao5o\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-umlsy7mo\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-umlsy7mo\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-525dp0ze\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-525dp0ze\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bzzav1mw\main.py", line 26, in <module>
+    modun = abs(z1*z2)
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-bzzav1mw\main.py", line 11, in __abs__
+    return float((self.a**2 + self**2)**0.5)
+                              ~~~~^^~
+TypeError: unsupported operand type(s) for ** or pow(): 'ComplexNumber' and 'int'

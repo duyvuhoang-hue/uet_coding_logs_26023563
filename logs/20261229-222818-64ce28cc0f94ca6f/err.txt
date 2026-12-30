@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-v3_2jy5k\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-53d6wpyu\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-4kpfr8ij\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-g_jbuy02\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-8ra17chc\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-08f0e5mi\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-lx8x_cur\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-yw8ifb6m\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9l3q80au\main.py", line 21
+    print(f'{d:.2f')
+                   ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '{'

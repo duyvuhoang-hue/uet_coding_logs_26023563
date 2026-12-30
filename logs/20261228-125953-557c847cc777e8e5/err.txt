@@ -1,0 +1,90 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_lsdvqa_\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-95j63hkn\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-1jrkki4h\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9vpjvpts\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-44d5bpey\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-j_y5xguj\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-3q4iqp_w\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xlb8_l9r\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nuvv508s\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-pchpdyjo\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #11 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-31bpm7mc\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #12 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-w1ikc043\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #13 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-679nepg6\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #14 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-te0mhnm3\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #15 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-4v0hwtna\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #16 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mlvp8npk\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #17 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-4_a4pywz\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)
+=== #18 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7wobktj2\main.py", line 23
+    print(f'{tk.balance:.2f})
+          ^
+SyntaxError: unterminated f-string literal (detected at line 23)

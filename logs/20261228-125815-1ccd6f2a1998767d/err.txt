@@ -1,0 +1,111 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-qqg2ms6e\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e3y81p3g\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vioyh174\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-68ioobbh\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mauwllru\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-k7l_0m5n\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_d3gvb8g\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-rh440ap9\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-s10_pc_h\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-p83rx62v\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kmlxdbmp\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mpa29ql8\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_jqgc5of\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9u0xgc7t\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9u0xgc7t\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-140n4s_t\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-b4zg1k58\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-68f4dfu0\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-pk66td3z\main.py", line 22, in <module>
+    tk.withdraw(so_tien)
+    ^^^^^^^^^^^
+AttributeError: 'BankAccount' object has no attribute 'withdraw'. Did you mean '.withdraww' instead of '.withdraw'?

@@ -1,0 +1,10 @@
+=== #1 ===
+None
+=== #2 ===
+<built-in method lower of str object at 0x00007FFA283219D8>
+=== #3 ===
+<built-in method lower of str object at 0x00007FFA28321AF8>
+=== #4 ===
+<built-in method lower of str object at 0x00007FFA28321678>
+=== #5 ===
+<built-in method lower of str object at 0x00007FFA28321738>

@@ -1,0 +1,271 @@
+=== #1 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #2 ===
+Ha
+2
+A 6
+B 7
+=== #3 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #4 ===
+KieuAnh
+1
+Only 3.4
+=== #5 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #6 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #7 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #8 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #9 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #10 ===
+Ha
+2
+A 6
+B 7
+=== #11 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #12 ===
+KieuAnh
+1
+Only 3.4
+=== #13 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #14 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #15 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #16 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #17 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #18 ===
+Ha
+2
+A 6
+B 7
+=== #19 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #20 ===
+KieuAnh
+1
+Only 3.4
+=== #21 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #22 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #23 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #24 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #25 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #26 ===
+Ha
+2
+A 6
+B 7
+=== #27 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #28 ===
+KieuAnh
+1
+Only 3.4
+=== #29 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #30 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #31 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #32 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #33 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #34 ===
+KieuAnh
+1
+Only 3.4
+=== #35 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #36 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #37 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #38 ===
+KieuAnh
+1
+Only 3.4
+=== #39 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #40 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #41 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #42 ===
+KieuAnh
+1
+Only 3.4
+=== #43 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #44 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30

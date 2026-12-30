@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-1jt6wts4\main.py", line 12
+    if self.month in:
+                    ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-qp_c1pvx\main.py", line 12
+    if self.month in:
+                    ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-b79wpzvz\main.py", line 12
+    if self.month in:
+                    ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-joccb6k4\main.py", line 12
+    if self.month in:
+                    ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m1b0d39_\main.py", line 12
+    if self.month in:
+                    ^
+SyntaxError: invalid syntax

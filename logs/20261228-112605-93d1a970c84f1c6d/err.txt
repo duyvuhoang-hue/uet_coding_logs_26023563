@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-oupndgw_\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-k594xt7f\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-98_fknou\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xk0dzn3r\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-6ttsnrqj\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-yvaf7q3q\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-k6ewidkn\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2hfypim0\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-1ossdl78\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-i5p6xtfd\main.py", line 31, in <module>
+    print(f'{Student.name} {student.avg():.2f} {student.rank()}')
+             ^^^^^^^^^^^^
+AttributeError: type object 'Student' has no attribute 'name'

@@ -1,0 +1,72 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9ob5_htl\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9ob5_htl\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ss4_vy37\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ss4_vy37\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ce4tev_3\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ce4tev_3\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-hfm0udlg\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-hfm0udlg\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-lhaz9rlc\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-lhaz9rlc\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-83d7v31n\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-83d7v31n\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_u037g56\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_u037g56\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-dkuypjb5\main.py", line 29, in <module>
+    student.add_score(subject, score)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-dkuypjb5\main.py", line 6, in add_score
+    self.scores[subject] = score
+    ~~~~~~~~~~~^^^^^^^^^
+TypeError: list indices must be integers or slices, not str

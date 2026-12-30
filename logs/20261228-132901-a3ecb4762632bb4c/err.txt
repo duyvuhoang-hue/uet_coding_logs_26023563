@@ -1,0 +1,40 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-jgvf7jtk\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-_zp5ofzr\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-89oy_4tk\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ibew1p2g\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2t80aet2\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ft06pkow\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-2j5t1e8c\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-12_wyfsb\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-o1ixae0b\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-0xefg3mc\main.py", line 4
+    
+IndentationError: expected an indented block after 'for' statement on line 3

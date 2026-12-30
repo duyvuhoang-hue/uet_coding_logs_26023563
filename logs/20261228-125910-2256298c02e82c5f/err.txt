@@ -1,0 +1,162 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e5ifiibi\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-e5ifiibi\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-tcil6s63\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-tcil6s63\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nhto29ze\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nhto29ze\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m1i7_17n\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m1i7_17n\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vm1vexh1\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vm1vexh1\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-wxgc7nwv\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-wxgc7nwv\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-712a0omu\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-712a0omu\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-eev49m5f\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-eev49m5f\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zhg81lpq\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zhg81lpq\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-38codl5f\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-38codl5f\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7a2w19b_\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7a2w19b_\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-i0dbavf0\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-i0dbavf0\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zd2jxa18\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zd2jxa18\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7sy2ar51\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7sy2ar51\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-p_s0fvt8\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-p_s0fvt8\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-6qtm55eo\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-6qtm55eo\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mziblps2\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-mziblps2\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-hqv4d0qz\main.py", line 23, in <module>
+    print(tk)
+    ~~~~~^^^^
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-hqv4d0qz\main.py", line 12, in __str__
+    return f'{self.owner}: {self.balance:. 2f}'
+                           ^^^^^^^^^^^^^^^^^^^
+ValueError: Format specifier missing precision

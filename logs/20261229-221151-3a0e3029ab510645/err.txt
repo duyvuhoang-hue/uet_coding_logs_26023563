@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ddulqbbe\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7mstcjr1\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-7qaugv3n\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-5n0phlaw\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-44ll15dm\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-yxu6cs46\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-0nwe_1k9\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-xwrkw21y\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-fzxwk5my\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-9ff18137\main.py", line 9
+    return self.phut = 0 and self.giay = 0
+                     ^
+SyntaxError: invalid syntax

@@ -1,0 +1,425 @@
+=== #1 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #2 ===
+Ha
+2
+A 6
+B 7
+=== #3 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #4 ===
+KieuAnh
+1
+Only 3.4
+=== #5 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #6 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #7 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #8 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #9 ===
+Dung
+6
+S1 5.10
+S2 5.90
+S3 4.95
+S4 5.00
+S5 6.20
+S6 4.85
+=== #10 ===
+Phuc
+4
+A 8.01
+B 8.00
+C 7.99
+D 8.02
+=== #11 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #12 ===
+Ha
+2
+A 6
+B 7
+=== #13 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #14 ===
+KieuAnh
+1
+Only 3.4
+=== #15 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #16 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #17 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #18 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #19 ===
+Dung
+6
+S1 5.10
+S2 5.90
+S3 4.95
+S4 5.00
+S5 6.20
+S6 4.85
+=== #20 ===
+Phuc
+4
+A 8.01
+B 8.00
+C 7.99
+D 8.02
+=== #21 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #22 ===
+Ha
+2
+A 6
+B 7
+=== #23 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #24 ===
+KieuAnh
+1
+Only 3.4
+=== #25 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #26 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #27 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #28 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #29 ===
+Dung
+6
+S1 5.10
+S2 5.90
+S3 4.95
+S4 5.00
+S5 6.20
+S6 4.85
+=== #30 ===
+Phuc
+4
+A 8.01
+B 8.00
+C 7.99
+D 8.02
+=== #31 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #32 ===
+Ha
+2
+A 6
+B 7
+=== #33 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #34 ===
+KieuAnh
+1
+Only 3.4
+=== #35 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #36 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #37 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #38 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #39 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #40 ===
+Ha
+2
+A 6
+B 7
+=== #41 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #42 ===
+KieuAnh
+1
+Only 3.4
+=== #43 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #44 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #45 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #46 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #47 ===
+Dung
+6
+S1 5.10
+S2 5.90
+S3 4.95
+S4 5.00
+S5 6.20
+S6 4.85
+=== #48 ===
+Phuc
+4
+A 8.01
+B 8.00
+C 7.99
+D 8.02
+=== #49 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #50 ===
+Ha
+2
+A 6
+B 7
+=== #51 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #52 ===
+KieuAnh
+1
+Only 3.4
+=== #53 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #54 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #55 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #56 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
+=== #57 ===
+Dung
+6
+S1 5.10
+S2 5.90
+S3 4.95
+S4 5.00
+S5 6.20
+S6 4.85
+=== #58 ===
+Phuc
+4
+A 8.01
+B 8.00
+C 7.99
+D 8.02
+=== #59 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #60 ===
+KieuAnh
+1
+Only 3.4
+=== #61 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #62 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #63 ===
+KieuAnh
+1
+Only 3.4
+=== #64 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #65 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #66 ===
+KieuAnh
+1
+Only 3.4
+=== #67 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0

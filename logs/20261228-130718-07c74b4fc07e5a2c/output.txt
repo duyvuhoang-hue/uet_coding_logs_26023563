@@ -1,0 +1,132 @@
+=== #1 ===
+Minh 8.17 Excellent
+Math
+=== #2 ===
+Ha 6.50 Good
+B
+=== #3 ===
+Nam 5.00 Average
+Z
+=== #4 ===
+KieuAnh 3.40 Poor
+Only
+=== #5 ===
+Giang 6.20 Average
+S1
+=== #6 ===
+Linh 6.67 Good
+Physics
+=== #7 ===
+An 8.00 Excellent
+Math
+=== #8 ===
+Binh 6.50 Good
+Math
+=== #9 ===
+Minh 8.17 Excellent
+Math
+=== #10 ===
+Ha 6.50 Good
+B
+=== #11 ===
+Nam 5.00 Average
+Z
+=== #12 ===
+KieuAnh 3.40 Poor
+Only
+=== #13 ===
+Giang 6.20 Average
+S1
+=== #14 ===
+Linh 6.67 Good
+Physics
+=== #15 ===
+An 8.00 Excellent
+Math
+=== #16 ===
+Binh 6.50 Good
+Math
+=== #17 ===
+Minh 8.17 Excellent
+Math
+=== #18 ===
+Ha 6.50 Good
+B
+=== #19 ===
+Nam 5.00 Average
+Z
+=== #20 ===
+KieuAnh 3.40 Poor
+Only
+=== #21 ===
+Giang 6.20 Average
+S1
+=== #22 ===
+Linh 6.67 Good
+Physics
+=== #23 ===
+An 8.00 Excellent
+Math
+=== #24 ===
+Binh 6.50 Good
+Math
+=== #25 ===
+Minh 8.17 Excellent
+Math
+=== #26 ===
+Ha 6.50 Good
+B
+=== #27 ===
+Nam 5.00 Average
+Z
+=== #28 ===
+KieuAnh 3.40 Poor
+Only
+=== #29 ===
+Giang 6.20 Average
+S1
+=== #30 ===
+Linh 6.67 Good
+Physics
+=== #31 ===
+An 8.00 Excellent
+Math
+=== #32 ===
+Binh 6.50 Good
+Math
+=== #33 ===
+Minh 8.17 Excellent
+Math
+=== #34 ===
+KieuAnh 3.40 Poor
+Only
+=== #35 ===
+Giang 6.20 Average
+S1
+=== #36 ===
+An 8.00 Excellent
+Math
+=== #37 ===
+Minh 8.17 Excellent
+Math
+=== #38 ===
+KieuAnh 3.40 Poor
+Only
+=== #39 ===
+Giang 6.20 Average
+S1
+=== #40 ===
+An 8.00 Excellent
+Math
+=== #41 ===
+Minh 8.17 Excellent
+Math
+=== #42 ===
+KieuAnh 3.40 Poor
+Only
+=== #43 ===
+Giang 6.20 Average
+S1
+=== #44 ===
+An 8.00 Excellent
+Math

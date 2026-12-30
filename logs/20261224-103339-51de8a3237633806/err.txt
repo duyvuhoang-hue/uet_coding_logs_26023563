@@ -1,0 +1,5 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-vd82gcpm\main.py", line 1, in <module>
+    t = int(input())
+ValueError: invalid literal for int() with base 10: '36.5'

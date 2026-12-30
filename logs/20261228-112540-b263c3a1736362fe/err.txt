@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-nkfhjrqa\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-1anqf0z4\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zkdn64lc\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-b_ma5yhv\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-ri51_5i8\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-m3vlon73\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-5d9sa107\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-zstcw1j9\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-b8rsaknp\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Duy\AppData\Local\Temp\py-run-kresptp4\main.py", line 24, in <module>
+    student = student(name)
+              ^^^^^^^
+NameError: name 'student' is not defined. Did you mean: 'Student'?

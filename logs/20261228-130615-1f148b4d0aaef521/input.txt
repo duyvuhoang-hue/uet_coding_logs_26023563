@@ -1,0 +1,49 @@
+=== #1 ===
+Minh
+3
+Math 9
+Phys 8
+Eng 7.5
+=== #2 ===
+Ha
+2
+A 6
+B 7
+=== #3 ===
+Nam
+3
+X 4
+Y 5
+Z 6
+=== #4 ===
+KieuAnh
+1
+Only 3.4
+=== #5 ===
+Giang
+4
+S1 6.4
+S2 6.1
+S3 6.3
+S4 6.0
+=== #6 ===
+Linh
+3
+Math 6.66
+English 6.67
+Physics 6.68
+=== #7 ===
+An
+5
+Math 9.25
+Physics 8.10
+English 7.75
+Chem 8.60
+Bio 6.30
+=== #8 ===
+Binh
+4
+Math 7
+Physics 6.453
+English 6.09
+Chem 6.453
